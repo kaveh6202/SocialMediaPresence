@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Credentials - DO NOT COMMIT
+appsettings.json
+appsettings.*.json
+!appsettings.template.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
